@@ -71,18 +71,18 @@ python lag_prompt.py --vurdering eksempler/mat0015-elev-a.json --dato 2025-03-01
 
 Vis advarselen øverst i utskriften. Den sier at læreplanen nå er MAT01-05, og at ingen av elevens mål finnes i utsnittet. Resten av prompten trenger du ikke vise.
 
-### d) Studieforberedende: elev C i 1T (Vg1)
+### d) Fellesfag på yrkesfag: elev C i matematikk 1P-Y, teknologi- og industrifag (Vg1)
 
 ```
-python lag_prompt.py --vurdering eksempler/mat1021-elev-c.json --kall
+python lag_prompt.py --vurdering eksempler/mat1129-elev-c.json --kall
 ```
 
-Pek på forslagene under «Neste steg» som viser til KM224, KM228, KM229 eller KM231. Det er 10.-trinnsmål i den gamle læreplanen MAT01-05. Det er dette som er avviket om `bygger-paa`.
+Pek på forslagene under «Neste steg» som viser til KM224, KM223 eller KM242. Det er 10.-trinnsmål i den gamle læreplanen MAT01-05. Det er dette som er avviket om `bygger-paa`.
 
 ### Valgfritt: billigere modell
 
 ```
-python lag_prompt.py --vurdering eksempler/mat1021-elev-c.json --kall --modell sonnet
+python lag_prompt.py --vurdering eksempler/mat1129-elev-c.json --kall --modell sonnet
 ```
 
 Sonnet gir nesten like gode svar til under halv pris. Kostnaden står nederst i utskriften. Se [kostnad.md](kostnad.md).

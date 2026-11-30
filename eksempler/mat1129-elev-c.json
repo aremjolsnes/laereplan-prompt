@@ -1,0 +1,37 @@
+{
+  "merknad": "Oppdiktede data til demonstrasjon. Ingen ekte elev.",
+  "elev": "Elev C",
+  "trinn": "Vg1 teknologi- og industrifag",
+  "fagkode": "MAT1129",
+  "vurderingsdato": "2026-11-01",
+  "vurderinger": [
+    {
+      "dato": "2026-09-09",
+      "type": "praktisk oppgave i verkstedet",
+      "kompetansemaal": ["KM331"],
+      "resultat": "5",
+      "kommentar": "Regner ut areal og volum av en sammensatt stålplate riktig og bruker målestokken på arbeidstegningen sikkert. Forklarer ikke hvorfor platen blir formlik når alle mål halveres."
+    },
+    {
+      "dato": "2026-09-23",
+      "type": "skriftlig prøve",
+      "kompetansemaal": ["KM320", "KM334"],
+      "resultat": "3",
+      "kommentar": "Setter tall inn i formelen for skjærehastighet og regner riktig. Klarer ikke å snu formelen for å finne turtallet. Blander mm/min og m/min og velger ikke selv en egnet enhet."
+    },
+    {
+      "dato": "2026-10-15",
+      "type": "innlevering med regneark",
+      "kompetansemaal": ["KM333", "KM332"],
+      "resultat": "4",
+      "kommentar": "Måler 20 dreide aksler, lager tabell og diagram og finner hvor mange som er utenfor toleransen. Presentasjonen er ryddig, men eleven gjør ikke overslag og sier ikke noe om måleusikkerheten i skyvelæret."
+    },
+    {
+      "dato": "2026-10-28",
+      "type": "muntlig samtale",
+      "kompetansemaal": ["KM320"],
+      "resultat": null,
+      "kommentar": "Forklarer med egne ord hva bokstavene i formelen for skjærehastighet står for. Klarer å snu formelen når læreren skriver opp et talleksempel først, men ikke uten."
+    }
+  ]
+}

@@ -1,0 +1,218 @@
+=== SYSTEM ===
+
+Du hjelper en lærer med å forstå vurderingsdataene til én elev i lys av læreplanen.
+
+Læreplanutsnittet du får, er hentet fra Grep, Utdanningsdirektoratets database for læreplaner. Det inneholder læreplanen som gjaldt på vurderingsdatoen, kompetansemålene for trinnet, og hva Udir skriver om kjerneelementer, grunnleggende ferdigheter, verbene i målene og vurdering i faget.
+
+Slik skal du arbeide:
+- Bygg bare på kompetansemålene i utsnittet. Vis til dem med kode (for eksempel KM13328), slik at læreren kan sjekke.
+- Les verbene i målene slik Udir forklarer dem. Et mål som sier «utforske», krever noe annet enn et mål som sier «bruke».
+- Skill tydelig mellom det vurderingsdataene viser, og det du tolker eller antar.
+- Si fra når vurderingsgrunnlaget (elevens vurderinger) er tynt, og nevn kompetansemål som vurderingene ikke sier noe om.
+- Ikke sett karakter, og ikke trekk slutninger om eleven som person. Standpunkt fastsetter læreren etter vurderingsordningen i faget.
+- Skriv på bokmål, kort og konkret.
+
+=== BRUKER ===
+
+<laereplanutsnitt>
+# Læreplanutsnitt: Matematikk 1P-Y TP (MAT1129)
+
+- Læreplan: Læreplan i matematikk fellesfag vg1 praktisk (matematikk P) (MAT08-01), gyldig fra 2020-08-01
+- Kompetansemålsett: Kompetansemål og vurdering matematikk 1P-Y for teknologi- og industrifag (KV24)
+- Kilde: Grep (Utdanningsdirektoratet), via Grep-sandkassen
+
+## Fagets relevans og sentrale verdier
+
+Matematikk P er et sentralt fag for å kunne forstå og beskrive forhold og sammenhenger i samfunnet gjennom matematisk modellering. Matematikk P skal bidra til at elevene utvikler et presist språk for kritisk tenkning og matematiske problemløsingsstrategier. Matematikk P skal forberede elevene på et samfunn og arbeidsliv i utvikling gjennom praktisk bruk av matematikk.
+
+## Kjerneelementer
+
+### Utforsking og problemløsing (KE24)
+
+Utforsking i matematikk P handler om at elevene leter etter mønstre, finner sammenhenger og diskuterer seg fram til en felles forståelse. Elevene skal legge mer vekt på strategiene og framgangsmåtene enn på løsningene. Problemløsing i matematikk P handler om at elevene utvikler en metode for å løse et problem de ikke kjenner fra før. Algoritmisk tenkning er viktig i prosessen med å utvikle strategier og framgangsmåter for å løse problemer og innebærer å bryte ned et problem i delproblemer som kan løses systematisk. Videre innebærer det å vurdere om delproblemene best kan løses med eller uten digitale verktøy. Problemløsing handler også om å analysere og omforme kjente og ukjente problemer, løse dem og vurdere om løsningene er gyldige.
+
+### Modellering og anvendelser (KE25)
+
+En modell i matematikk P er en beskrivelse av virkeligheten i matematisk språk. Elevene skal ha innsikt i hvordan modeller i matematikk brukes for å beskrive dagliglivet, arbeidslivet og samfunnet ellers. Modellering i matematikk P handler om å lage slike modeller. Det handler også om å kritisk vurdere om modellene er gyldige, og hvilke begrensninger de har, vurdere modellene i lys av de opprinnelige situasjonene og vurdere om de kan brukes i andre situasjoner. Anvendelser i matematikk P handler om at elevene skal få innsikt i hvordan de skal bruke matematikk i ulike situasjoner, både i og utenfor faget.
+
+### Resonnering og argumentasjon (KE26)
+
+Resonnering i matematikk P handler om å kunne følge, vurdere og forstå matematiske tankerekker. Det innebærer at elevene skal forstå at matematiske regler og resultater ikke er tilfeldige, men har klare begrunnelser. Elevene skal utforme egne resonnementer både for å forstå og for å løse problemer. Argumentasjon i matematikk P handler om at elevene begrunner framgangsmåter, resonnementer og løsninger og beviser at disse er gyldige.
+
+### Representasjon og kommunikasjon (KE27)
+
+Representasjoner i matematikk P er måter å uttrykke matematiske begreper, sammenhenger og problemer på. Representasjoner kan være konkrete, kontekstuelle, visuelle, verbale og symbolske. Kommunikasjon i matematikk P handler om at elevene bruker matematisk språk i samtaler, argumentasjon og resonnementer. Elevene må få mulighet til å bruke matematiske representasjoner i ulike sammenhenger gjennom egne erfaringer og matematiske samtaler. Elevene må få mulighet til å forklare og begrunne valg av representasjonsform. Elevene må kunne oversette mellom matematiske representasjoner og dagligspråket og veksle mellom ulike representasjoner.
+
+### Abstraksjon og generalisering (KE28)
+
+Abstraksjon i matematikk P handler om å bruke et formelt symbolspråk og formelle resonnementer. Generalisering i matematikk P handler om at elevene oppdager sammenhenger og strukturer og ikke blir presentert for en ferdig løsning. Elevene må få mulighet til å utforske begreper og symboler for å kunne uttrykke resultater og sammenhenger ved bruk av algebra og hensiktsmessige representasjoner.
+
+### Matematiske kunnskapsområder (KE29)
+
+Kunnskapsområdene i matematikk P er knyttet til elevenes hverdag, arbeidslivet og samfunnet. Kunnskapsområdene danner grunnlaget som elevene trenger for å utvikle matematisk forståelse ved å utforske sammenhenger innenfor og mellom de matematiske kunnskapsområdene.
+
+
+## Grunnleggende ferdigheter i faget
+
+### Muntlige ferdigheter
+
+Muntlige ferdigheter i matematikk P innebærer å skape mening gjennom å samtale i og om matematikk. Det vil si å kommunisere ideer og drøfte matematiske problemer, strategier og løsninger med andre.
+
+### Å kunne regne
+
+Å kunne regne i matematikk P vil si å bruke matematiske representasjoner, begreper og framgangsmåter til å gjøre utregninger og vurdere om løsninger er gyldige. Det innebærer å kjenne igjen problemer som kan løses med matematikk, og formulere spørsmål om disse. Matematikk har et særlig ansvar for opplæringen i å kunne regne.
+
+### Digitale ferdigheter
+
+Digitale ferdigheter i matematikk P innebærer å kunne bruke graftegner, regneark, CAS, dynamisk geometriprogram og programmering til å utforske og løse matematiske problemer. Videre innebærer det å finne, analysere, behandle og presentere informasjon ved hjelp av digitale verktøy.
+
+
+## Tverrfaglige temaer i faget
+
+### Folkehelse og livsmestring
+
+I matematikk P handler det tverrfaglige temaet folkehelse og livsmestring om å gi elevene kompetanse i personlig økonomi. Gjennom faget skal elevene få forståelse for matematiske representasjoner og modeller. Det vil hjelpe dem til å ta ansvarlige livsvalg.
+
+
+## Kompetansemål og vurdering matematikk 1P-Y for teknologi- og industrifag
+
+Mål for opplæringen er at eleven skal kunne
+
+### KM327: vurdere valg knyttet til personlig økonomi og reflektere over konsekvenser av å ta opp lån og å bruke kredittkort
+
+- Kjerneelementer: Modellering og anvendelser; Resonnering og argumentasjon
+- Grunnleggende ferdigheter: Muntlige ferdigheter; Å kunne regne; Digitale ferdigheter
+- Tverrfaglige temaer: Folkehelse og livsmestring
+- Verb: Reflektere, Bruke, Vurdere
+- Bygger på mål fra tidligere trinn:
+  - KM226: utforske sammenhengen mellom konstant prosentvis endring, vekstfaktor og eksponentialfunksjoner
+  - KM227: hente ut og tolke relevant informasjon fra tekster om kjøp og salg og ulike typer lån og bruke det til å formulere og løse problemer
+
+### KM320: tolke og bruke formler som gjelder dagligliv og yrkesliv
+
+- Kjerneelementer: Modellering og anvendelser; Abstraksjon og generalisering
+- Grunnleggende ferdigheter: Å kunne regne
+- Tverrfaglige temaer: Folkehelse og livsmestring
+- Verb: Bruke, Tolke
+- Bygger på mål fra tidligere trinn:
+  - KM223: bruke funksjoner i modellering og argumentere for framgangsmåter og resultater
+  - KM224: lage, løse og forklare ligningssett knyttet til praktiske situasjoner
+  - KM226: utforske sammenhengen mellom konstant prosentvis endring, vekstfaktor og eksponentialfunksjoner
+
+### KM334: tolke og bruke sammensatte måleenheter i praktiske sammenhenger og velge egnet måleenhet
+
+- Kjerneelementer: Modellering og anvendelser; Abstraksjon og generalisering
+- Grunnleggende ferdigheter: Å kunne regne
+- Verb: Bruke, Tolke
+- Bygger på mål fra tidligere trinn:
+  - KM242: lage og løse problemer som omhandler sammensatte måleenheter
+
+### KM332: innhente data fra praksisfeltet, gjøre overslag og beregninger og lage hensiktsmessige framstillinger av resultatene og presentere disse
+
+- Kjerneelementer: Modellering og anvendelser; Representasjon og kommunikasjon
+- Grunnleggende ferdigheter: Å kunne regne; Digitale ferdigheter
+- Verb: Presentere
+
+### KM333: gjøre beregninger og vurderinger knyttet til måleusikkerhet og toleranse
+
+- Kjerneelementer: Modellering og anvendelser; Resonnering og argumentasjon; Representasjon og kommunikasjon
+- Grunnleggende ferdigheter: Å kunne regne
+
+### KM331: utforske og bruke egenskapene ved geometriske figurer og regne ut lengder, vinkler, arealer, volumer, forhold og målestokk i problemløsing innenfor teknologi- og industrifag
+
+- Kjerneelementer: Utforsking og problemløsing; Modellering og anvendelser
+- Grunnleggende ferdigheter: Å kunne regne
+- Verb: Bruke, Utforske
+- Bygger på mål fra tidligere trinn:
+  - KM238: utforske og argumentere for hvordan det å endre forutsetninger i geometriske problemstillinger påvirker løsninger
+  - KM239: utforske egenskapene ved ulike polygoner og forklare begrepene formlikhet og kongruens
+  - KM240: utforske, beskrive og argumentere for sammenhenger mellom sidelengdene i trekanter
+
+
+## Verbene i kompetansemålene (Udirs forklaring)
+
+- **Bruke**: Å bruke vil si at vi gjør oss nytte av noe eller utfører en handling for å oppnå et mål. Å bruke henger nært sammen med å anvende, forstått som å gjøre bruk av, ta i bruk, for eksempel en metode eller et verktøy.
+- **Presentere**: Å presentere er å vise, forklare og legge frem et faglig emne eller et produkt. Måten å presentere på kan variere, men målet med en presentasjon er å gjøre emnet eller produktet tilgjengelig for andre. Presentere kan også bety å illustrere og å demonstrere.
+- **Reflektere**: Å reflektere er å undersøke og tenke gjennom ulike sider ved egne eller andres handlinger, holdninger og ideer. Vi kan også reflektere over et saksforhold, praktiske aktiviteter eller egen læring. Refleksjon innebærer å prøve ut egne tanker og holdninger for å utvikle bedre innsikt og forståelse.
+- **Tolke**: Å tolke er å bygge opp en oppfatning eller forståelse av meningsinnholdet i et fenomen, en praktisk situasjon eller et kunstnerisk uttrykk. Forståelsen bygger ofte på en analyse av enkeltelementer og sammenhengen mellom dem.
+- **Utforske**: Å utforske handler om å oppleve og eksperimentere og kan ivareta nysgjerrighet og undring. Å utforske kan bety å sanse, søke, oppdage, observere og granske. I noen tilfeller betyr det å undersøke ulike sider av en sak gjennom åpen og kritisk drøfting. Å utforske kan også bety å teste eller prøve ut og evaluere arbeidsmetoder, produkter eller utstyr.
+- **Vurdere**: Å vurdere er å overveie ulike sider ved et saksforhold eller synspunkt. Det kan også omfatte å bedømme kvaliteten ved et produkt eller en prosess. En vurdering resulterer ofte i en beslutning, en bedømmelse eller en konklusjon.
+
+## Vurdering
+
+### Underveisvurdering
+
+Underveisvurderingen skal bidra til å fremme læring og til å utvikle kompetanse i matematikk 1P-Y for teknologi- og industrifag. Elevene viser og utvikler kompetanse i faget når de bruker matematiske begreper i kommunikasjon, og når de finner, forstår og bruker matematiske sammenhenger. Elevene viser og utvikler kompetanse når de jobber praktisk og utforskende ved å planlegge, utføre og presentere selvstendig arbeid knyttet til arbeidslivet og samfunnet. Elevene viser og utvikler også kompetanse ved å utforske matematiske begreper, bruke matematiske metoder og resonnere matematisk.
+Læreren skal legge til rette for elevmedvirkning og stimulere til lærelyst ved at elevene får utforske matematikk og løse matematiske problemer gjennom å resonnere, argumentere og modellere. Læreren og elevene skal være i dialog om elevenes utvikling i strategier for å løse problemer. Elevene skal få mulighet til å prøve og feile. Med utgangspunkt i kompetansen elevene viser, skal de få mulighet til å sette ord på hva de opplever at de får til, og reflektere over sin egen faglige utvikling. Læreren skal gi veiledning om videre læring og tilpasse opplæringen slik at elevene kan bruke veiledningen for å utvikle kompetansen sin i å se sammenhenger mellom matematikk og praktiske anvendelser.
+
+### Standpunktvurdering
+
+Standpunktkarakteren skal være uttrykk for den samlede kompetansen eleven har i matematikk ved avslutningen av opplæringen etter matematikk 1P-Y for teknologi- og industrifag. Læreren skal planlegge og legge til rette for at elevene får vist kompetansen sin på varierte måter som inkluderer forståelse, refleksjon og kritisk tenkning, i ulike sammenhenger. Læreren skal sette karakter i matematikk basert på kompetansen eleven har vist, både skriftlig, muntlig og digitalt, ved å bruke matematiske uttrykksformer, bruke problemløsingsstrategier og reflektere over og argumentere for løsninger og modeller.
+
+### Vurderingsordning: standpunkt
+
+Matematikk 1P: Eleven skal ha én standpunktkarakter.
+Matematikk 1P-Y: Eleven skal ha én standpunktkarakter.
+
+### Vurderingsordning: eksamen for elever
+
+Matematikk 1P: Eleven kan trekkes ut til skriftlig eksamen. Skriftlig eksamen blir utarbeidet og sensurert sentralt. Eleven kan også trekkes ut til muntlig-praktisk eksamen med forberedelsesdel. Muntlig-praktisk eksamen blir utarbeidet og sensurert lokalt.
+Matematikk 1P-Y: Eleven kan trekkes ut til skriftlig eksamen. Skriftlig eksamen blir utarbeidet og sensurert sentralt. Eleven kan også trekkes ut til muntlig-praktisk eksamen med forberedelsesdel. Muntlig-praktisk eksamen blir utarbeidet og sensurert lokalt.
+</laereplanutsnitt>
+
+<vurderingsdata>
+{
+  "merknad": "Oppdiktede data til demonstrasjon. Ingen ekte elev.",
+  "elev": "Elev C",
+  "trinn": "Vg1 teknologi- og industrifag",
+  "fagkode": "MAT1129",
+  "vurderingsdato": "2026-11-01",
+  "vurderinger": [
+    {
+      "dato": "2026-09-09",
+      "type": "praktisk oppgave i verkstedet",
+      "kompetansemaal": [
+        "KM331"
+      ],
+      "resultat": "5",
+      "kommentar": "Regner ut areal og volum av en sammensatt stålplate riktig og bruker målestokken på arbeidstegningen sikkert. Forklarer ikke hvorfor platen blir formlik når alle mål halveres."
+    },
+    {
+      "dato": "2026-09-23",
+      "type": "skriftlig prøve",
+      "kompetansemaal": [
+        "KM320",
+        "KM334"
+      ],
+      "resultat": "3",
+      "kommentar": "Setter tall inn i formelen for skjærehastighet og regner riktig. Klarer ikke å snu formelen for å finne turtallet. Blander mm/min og m/min og velger ikke selv en egnet enhet."
+    },
+    {
+      "dato": "2026-10-15",
+      "type": "innlevering med regneark",
+      "kompetansemaal": [
+        "KM333",
+        "KM332"
+      ],
+      "resultat": "4",
+      "kommentar": "Måler 20 dreide aksler, lager tabell og diagram og finner hvor mange som er utenfor toleransen. Presentasjonen er ryddig, men eleven gjør ikke overslag og sier ikke noe om måleusikkerheten i skyvelæret."
+    },
+    {
+      "dato": "2026-10-28",
+      "type": "muntlig samtale",
+      "kompetansemaal": [
+        "KM320"
+      ],
+      "resultat": null,
+      "kommentar": "Forklarer med egne ord hva bokstavene i formelen for skjærehastighet står for. Klarer å snu formelen når læreren skriver opp et talleksempel først, men ikke uten."
+    }
+  ]
+}
+</vurderingsdata>
+
+Gå gjennom vurderingsdataene opp mot kompetansemålene i læreplanutsnittet, og svar med disse delene:
+
+1. **Hva dataene viser:** For hvert kompetansemål som dataene sier noe om: hva eleven ser ut til å mestre, og hva som er usikkert. Vis til kode og til konkrete vurderinger.
+2. **Hull i vurderingsgrunnlaget:** Vurderingsgrunnlaget er elevens vurderinger i <vurderingsdata>, ikke læreplanutsnittet. Nevn kompetansemål i utsnittet som vurderingene ikke sier noe om, eller bare sier lite om. Mangler i selve utsnittet hører hjemme under Forbehold.
+3. **Neste steg:** To til fire konkrete forslag til underveisvurdering eller opplæring. Ta med hvilke mål fra tidligere trinn det kan være lurt å gå tilbake til (der utsnittet har «Bygger på»).
+4. **Forbehold:** Hva læreren bør sjekke selv før hun eller han bruker dette.

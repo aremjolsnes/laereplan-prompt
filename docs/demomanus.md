@@ -61,15 +61,15 @@ python lag_prompt.py --vurdering eksempler/mat0015-elev-a.json --dato 2025-03-01
 
 Samme fagkode, men nå gjaldt MAT01-05 (fra 2020) og ikke MAT01-06 (fra 1. august 2026). Skriptet advarer om at ingen av elevens mål finnes i utsnittet. En vurdering skal leses mot den læreplanen som gjaldt da den ble gitt.
 
-**d) Studieforberedende: elev C i 1T (Vg1)**
+**d) Fellesfag på yrkesfag: elev C i matematikk 1P-Y, teknologi- og industrifag (Vg1)**
 
 ```
-python lag_prompt.py --vurdering eksempler/mat1021-elev-c.json --kall
+python lag_prompt.py --vurdering eksempler/mat1129-elev-c.json --kall
 ```
 
-Poeng: eleven sliter med andregradsuttrykk (KM12759). «Bygger på» peker tilbake til 10. trinn (KM231, multiplikasjon av polynomer), og modellen kan bruke det til å foreslå hva som bør repeteres.
+Poeng: eleven klarer ikke å snu formler (KM320, tolke og bruke formler). «Bygger på» peker tilbake til 10. trinn (KM224, ligningssett), og modellen kan bruke det til å foreslå hva som bør repeteres.
 
-Ærlig merknad: 1T-planen (MAT09-02) peker på 10.-trinnsmål i **MAT01-05**. Det stemmer for dem som går Vg1 nå, men ikke for kullene etter.
+Ærlig merknad: 1P-Y-målene (MAT08-01) peker på 10.-trinnsmål i **MAT01-05**. Det stemmer for dem som går Vg1 nå, men ikke for kullene etter.
 
 **Ekstra hvis det er tid: elev B i naturfag 10. trinn** (`eksempler/nat0021-elev-b.json`). Naturfag har mange forklaringer av målene.
 
@@ -108,7 +108,7 @@ Fellesfag og studieforberedende ↔ ESCO står på idélista (via ISCED-F og kun
 ## 6. Begrensninger (3 min)
 
 - Utsnittet gjelder bare **LK20**. Fagkoder uten LK20-læreplan (privatskolekoder, UPF og forsøk) gir tomt svar. Det er tilsiktet i Grep.
-- **Bygger på** er registrert for mange læreplaner, også i yrkesfag, men ikke for alle. 15 gjeldende læreplaner peker på mål i utgåtte versjoner, blant annet 1T, 1P og historie. Sannsynlig årsak: grunnskoleplanene fikk nye versjoner 1. august 2026, og pekerne fra videregående ble ikke oppdatert.
+- **Bygger på** er registrert for mange læreplaner, også i yrkesfag, men ikke for alle. 13 gjeldende læreplaner peker på mål i utgåtte versjoner, blant annet 1P-Y, 2P og historie. Sannsynlig årsak: grunnskoleplanene fikk nye versjoner 1. august 2026, og pekerne fra videregående ble ikke oppdatert.
 - **Forklaring av målet** finnes for rundt 400 mål i 77 læreplaner, flest i matematikk og naturfag.
 - Sandkassen er et eksperiment, ikke en tjeneste fra Udir. Den kjører på en liten maskin og kan være treg første gang.
 - **Ekte elevdata** til en språkmodell krever avklart behandlingsgrunnlag, databehandleravtale og personvernvurdering.

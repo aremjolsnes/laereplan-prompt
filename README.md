@@ -111,7 +111,7 @@ Datoen er vurderingsdatoen i vurderingsfila hvis den finnes, ellers dagens dato.
 | `lag_prompt.py` | Henter utsnittet, gjør grafen om til Markdown, bygger prompten, sender den eventuelt til Claude |
 | `maler/system.md` | Systemprompten: rollen og reglene modellen skal følge |
 | `maler/oppgave.md` | Brukerprompten, med plass til `{utsnitt}` og `{vurdering}` |
-| `eksempler/*.json` | Oppdiktede vurderingsdata: matematikk 10. trinn, naturfag 10. trinn og matematikk 1T |
+| `eksempler/*.json` | Oppdiktede vurderingsdata: matematikk 10. trinn, naturfag 10. trinn, matematikk 1T og matematikk 1P-Y |
 | `demo/` | Ferdige prompter (og svar) som reserve under demo |
 | [`docs/demomanus.md`](docs/demomanus.md) | Manus for en demo på ca. 30 minutter |
 | [`docs/oeving.md`](docs/oeving.md) | Trinn for trinn: hva du gjør og hvor (VS Code, nettleser) i hvert punkt i demoen |
@@ -137,6 +137,6 @@ Formatet er bare et eksempel. Det som betyr noe, er at hver vurdering viser til 
 ## Begrensninger
 
 - Bare læreplaner i LK20. Fagkoder uten LK20-læreplan (for eksempel privatskolekoder og UPF) gir tomt utsnitt.
-- `bygger-paa` er registrert for mange læreplaner, også i yrkesfag, men ikke for alle. 15 gjeldende læreplaner peker på mål i læreplaner som ikke gjelder lenger (for eksempel 1T → MAT01-05, historie → SAF01-04).
+- `bygger-paa` er registrert for mange læreplaner, også i yrkesfag, men ikke for alle. 13 gjeldende læreplaner peker på mål i læreplaner som ikke gjelder lenger (for eksempel historie, HIS01-03 → SAF01-04).
 - Forklaring av målene finnes for rundt 400 mål i 77 læreplaner, flest i matematikk og naturfag.
 - Grep-sandkassen er et eksperiment og ikke en tjeneste fra Utdanningsdirektoratet.
